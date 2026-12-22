@@ -1,0 +1,145 @@
+/Users/pavanmantha/Pavans/PracticeExamples/DataScience_Practice/LLMs/vision-embeddings-evaluation/src/vision_embeddings_evaluation/qdrant_store.py:14: UserWarning: Api key is used with an insecure connection.
+  self.client = QdrantClient(url=config.QDRANT_URL, api_key=os.environ["QDRANT_API_KEY"])
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/ibm-granite/granite-embedding-748m-vision-r2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'ibm-granite/granite-embedding-748m-vision-r2'.
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 16074.89it/s]
+answered 1/31
+answered 2/31
+answered 3/31
+answered 4/31
+answered 5/31
+answered 6/31
+answered 7/31
+answered 8/31
+answered 9/31
+answered 10/31
+answered 11/31
+answered 12/31
+answered 13/31
+answered 14/31
+answered 15/31
+answered 16/31
+answered 17/31
+answered 18/31
+answered 19/31
+answered 20/31
+answered 21/31
+answered 22/31
+answered 23/31
+answered 24/31
+answered 25/31
+answered 26/31
+answered 27/31
+answered 28/31
+answered 29/31
+answered 30/31
+answered 31/31
+images granite-multi {'questions': 31, 'hit@1': 0.839, 'hit@3': 0.968, 'hit@5': 1.0, 'mrr': 0.906, 'ndcg@5': 0.93, 'faithfulness': 0.935, 'answer_relevancy': 0.991, 'context_precision': 0.99, 'context_recall': 0.979, 'answer_correctness': 0.875}
+/Users/pavanmantha/Pavans/PracticeExamples/DataScience_Practice/LLMs/vision-embeddings-evaluation/src/vision_embeddings_evaluation/qdrant_store.py:14: UserWarning: Api key is used with an insecure connection.
+  self.client = QdrantClient(url=config.QDRANT_URL, api_key=os.environ["QDRANT_API_KEY"])
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/ibm-granite/granite-embedding-748m-vision-r2: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'ibm-granite/granite-embedding-748m-vision-r2'.
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights: 100%|██████████| 608/608 [00:00<00:00, 6999.62it/s]
+/Users/pavanmantha/Pavans/PracticeExamples/DataScience_Practice/LLMs/vision-embeddings-evaluation/src/vision_embeddings_evaluation/qdrant_store.py:14: UserWarning: Api key is used with an insecure connection.
+  self.client = QdrantClient(url=config.QDRANT_URL, api_key=os.environ["QDRANT_API_KEY"])
+answered 1/31
+answered 2/31
+answered 3/31
+answered 4/31
+answered 5/31
+answered 6/31
+answered 7/31
+answered 8/31
+answered 9/31
+answered 10/31
+answered 11/31
+answered 12/31
+answered 13/31
+answered 14/31
+answered 15/31
+answered 16/31
+answered 17/31
+answered 18/31
+answered 19/31
+answered 20/31
+answered 21/31
+answered 22/31
+answered 23/31
+answered 24/31
+answered 25/31
+answered 26/31
+answered 27/31
+answered 28/31
+answered 29/31
+answered 30/31
+answered 31/31
+llamaindex granite-multi {'questions': 31, 'hit@1': 0.806, 'hit@3': 1.0, 'hit@5': 1.0, 'mrr': 0.898, 'ndcg@5': 0.924, 'faithfulness': 0.898, 'answer_relevancy': 0.924, 'context_precision': 0.922, 'context_recall': 0.901, 'answer_correctness': 0.847}
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/Qwen/Qwen3-VL-Embedding-2B: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'Qwen/Qwen3-VL-Embedding-2B'.
+Loading weights:   0%|          | 0/625 [00:00<?, ?it/s]Loading weights:  77%|███████▋  | 484/625 [00:00<00:00, 4832.46it/s]Loading weights: 100%|██████████| 625/625 [00:00<00:00, 5797.61it/s]
+Default prompt name is set to 'default'. This prompt applies unless overridden by `prompt`, `prompt_name`, or a method-specific prompt, including an empty prompt.
+answered 1/31
+answered 2/31
+answered 3/31
+answered 4/31
+answered 5/31
+answered 6/31
+answered 7/31
+answered 8/31
+answered 9/31
+answered 10/31
+answered 11/31
+answered 12/31
+answered 13/31
+answered 14/31
+answered 15/31
+answered 16/31
+answered 17/31
+answered 18/31
+answered 19/31
+answered 20/31
+answered 21/31
+answered 22/31
+answered 23/31
+answered 24/31
+answered 25/31
+answered 26/31
+answered 27/31
+answered 28/31
+answered 29/31
+answered 30/31
+answered 31/31
+images qwen {'questions': 31, 'hit@1': 0.613, 'hit@3': 0.968, 'hit@5': 1.0, 'mrr': 0.788, 'ndcg@5': 0.842, 'faithfulness': 0.944, 'answer_relevancy': 0.995, 'context_precision': 0.991, 'context_recall': 0.921, 'answer_correctness': 0.868}
+/Users/pavanmantha/Pavans/PracticeExamples/DataScience_Practice/LLMs/vision-embeddings-evaluation/src/llamaindex_rag/rag.py:68: UserWarning: Api key is used with an insecure connection.
+  return QdrantClient(url=config.QDRANT_URL, api_key=os.environ["QDRANT_API_KEY"])
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/Qwen/Qwen3-VL-Embedding-2B: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'Qwen/Qwen3-VL-Embedding-2B'.
+Loading weights:   0%|          | 0/625 [00:00<?, ?it/s]Loading weights:  54%|█████▍    | 340/625 [00:00<00:00, 3398.30it/s]Loading weights: 100%|██████████| 625/625 [00:00<00:00, 4761.33it/s]
+answered 1/31
+answered 2/31
+answered 3/31
+answered 4/31
+answered 5/31
+answered 6/31
+answered 7/31
+answered 8/31
+answered 9/31
+answered 10/31
+answered 11/31
+answered 12/31
+answered 13/31
+answered 14/31
+answered 15/31
+answered 16/31
+answered 17/31
+answered 18/31
+answered 19/31
+answered 20/31
+answered 21/31
+answered 22/31
+answered 23/31
+answered 24/31
+answered 25/31
+answered 26/31
+answered 27/31
+answered 28/31
+answered 29/31
+answered 30/31
+answered 31/31
+llamaindex qwen {'questions': 31, 'hit@1': 0.387, 'hit@3': 0.806, 'hit@5': 0.968, 'mrr': 0.605, 'ndcg@5': 0.696, 'faithfulness': 0.866, 'answer_relevancy': 0.792, 'context_precision': 0.745, 'context_recall': 0.724, 'answer_correctness': 0.566}
