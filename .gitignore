@@ -6,3 +6,6 @@ __pycache__/
 results/
 dataset
 .idea
+paper
+paper_lre
+.DS_Store
